@@ -81,4 +81,4 @@ If you like Daicon and want to support its development, you can donate via [PayP
 
 ## License
 
-Daicon is released under the [MIT License](LICENSE).
+**Daicon is released under the [GPL-3.0 License](LICENSE).**
